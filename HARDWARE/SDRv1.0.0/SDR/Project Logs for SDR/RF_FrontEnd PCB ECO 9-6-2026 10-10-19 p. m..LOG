@@ -1,0 +1,1199 @@
+Added Component: Designator=C1(C0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Chip Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10nF"; VariantName = "[No Variations]"
+Added Component: Designator=C2(C0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Chip Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10nF"; VariantName = "[No Variations]"
+Added Component: Designator=C3(C0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Chip Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10nF"; VariantName = "[No Variations]"
+Added Component: Designator=C4(C0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Chip Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C5(C0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Chip Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C6(C0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Chip Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.47uF"; VariantName = "[No Variations]"
+Added Component: Designator=C7(C0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Chip Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C8(C0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Chip Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=P1(HDR1X7)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P2(HDR1X7)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R1(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "240R"; VariantName = "[No Variations]"
+Added Component: Designator=R2(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "240R"; VariantName = "[No Variations]"
+Added Component: Designator=R3(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R4(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "240R"; VariantName = "[No Variations]"
+Added Component: Designator=R5(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R6(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R7(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R8(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R9(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R10(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R11(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R12(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R13(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R14(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R15(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R16(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R17(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R18(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R19(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R20(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R21(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R22(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R23(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R24(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R25(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R26(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R27(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R28(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=R29(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "80R6"; VariantName = "[No Variations]"
+Added Component: Designator=R30(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R31(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R32(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R33(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R34(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R35(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R"; VariantName = "[No Variations]"
+Added Component: Designator=R36(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470R, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R37(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4k7, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R38(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4k7, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R39(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4K7, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R40(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "20K, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R41(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4K7, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R42(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "20K, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R43(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R44(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "39R"; VariantName = "[No Variations]"
+Added Component: Designator=R45(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "20K, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R46(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "20K, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R47(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "20K, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R48(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "20K, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R49(0603)
+Add component (AddParameter): Name = "Class I"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Class II"; Value = "Resistor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 0603 SMD"; Value = "612-595"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 1K"; Value = "912475"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 10K"; Value = "912591"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REF FARNELL 1206 SMD 510R"; Value = "4387065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470R, 5%"; VariantName = "[No Variations]"
+Added Component: Designator=U1(BGA96C80P9X16_1400X800X120)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'Micron Technology Inc.'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MT41K256M16TW-107:P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U2(BGA225C80P15X15_1300X1300X150)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/XC7Z010-1CLG225C/Xilinx/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Xilinx Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "XC7Z010-1CLG225C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "CSPBGA-225 Xilinx"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/XC7Z010-1CLG225C/Xilinx/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=1.35V Pin=R4-1
+Added Pin To Net: NetName=1.35V Pin=U1-A1
+Added Pin To Net: NetName=1.35V Pin=U1-A8
+Added Pin To Net: NetName=1.35V Pin=U1-B2
+Added Pin To Net: NetName=1.35V Pin=U1-C1
+Added Pin To Net: NetName=1.35V Pin=U1-C9
+Added Pin To Net: NetName=1.35V Pin=U1-D2
+Added Pin To Net: NetName=1.35V Pin=U1-D9
+Added Pin To Net: NetName=1.35V Pin=U1-E9
+Added Pin To Net: NetName=1.35V Pin=U1-F1
+Added Pin To Net: NetName=1.35V Pin=U1-G7
+Added Pin To Net: NetName=1.35V Pin=U1-H2
+Added Pin To Net: NetName=1.35V Pin=U1-H9
+Added Pin To Net: NetName=1.35V Pin=U1-K2
+Added Pin To Net: NetName=1.35V Pin=U1-K8
+Added Pin To Net: NetName=1.35V Pin=U1-N1
+Added Pin To Net: NetName=1.35V Pin=U1-N9
+Added Pin To Net: NetName=1.35V Pin=U1-R1
+Added Pin To Net: NetName=1.35V Pin=U1-R9
+Added Net: Name=1.35V
+Added Net: Name=5V
+Added Pin To Net: NetName=CTRL_IN0 Pin=U2-F13
+Added Net: Name=CTRL_IN0
+Added Pin To Net: NetName=CTRL_IN1 Pin=U2-F14
+Added Net: Name=CTRL_IN1
+Added Pin To Net: NetName=CTRL_IN2 Pin=U2-G15
+Added Net: Name=CTRL_IN2
+Added Pin To Net: NetName=CTRL_IN3 Pin=U2-F15
+Added Net: Name=CTRL_IN3
+Added Pin To Net: NetName=DDR_A0 Pin=R5-1
+Added Pin To Net: NetName=DDR_A0 Pin=U1-N3
+Added Pin To Net: NetName=DDR_A0 Pin=U2-P1
+Added Net: Name=DDR_A0
+Added Pin To Net: NetName=DDR_A1 Pin=R7-1
+Added Pin To Net: NetName=DDR_A1 Pin=U1-P7
+Added Pin To Net: NetName=DDR_A1 Pin=U2-N1
+Added Net: Name=DDR_A1
+Added Pin To Net: NetName=DDR_A2 Pin=R9-1
+Added Pin To Net: NetName=DDR_A2 Pin=U1-P3
+Added Pin To Net: NetName=DDR_A2 Pin=U2-M1
+Added Net: Name=DDR_A2
+Added Pin To Net: NetName=DDR_A3 Pin=R11-1
+Added Pin To Net: NetName=DDR_A3 Pin=U1-N2
+Added Pin To Net: NetName=DDR_A3 Pin=U2-M4
+Added Net: Name=DDR_A3
+Added Pin To Net: NetName=DDR_A4 Pin=R13-1
+Added Pin To Net: NetName=DDR_A4 Pin=U1-P8
+Added Pin To Net: NetName=DDR_A4 Pin=U2-P3
+Added Net: Name=DDR_A4
+Added Pin To Net: NetName=DDR_A5 Pin=R15-1
+Added Pin To Net: NetName=DDR_A5 Pin=U1-P2
+Added Pin To Net: NetName=DDR_A5 Pin=U2-P4
+Added Net: Name=DDR_A5
+Added Pin To Net: NetName=DDR_A6 Pin=R17-1
+Added Pin To Net: NetName=DDR_A6 Pin=U1-R8
+Added Pin To Net: NetName=DDR_A6 Pin=U2-P5
+Added Net: Name=DDR_A6
+Added Pin To Net: NetName=DDR_A7 Pin=R19-1
+Added Pin To Net: NetName=DDR_A7 Pin=U1-R2
+Added Pin To Net: NetName=DDR_A7 Pin=U2-M5
+Added Net: Name=DDR_A7
+Added Pin To Net: NetName=DDR_A8 Pin=R21-1
+Added Pin To Net: NetName=DDR_A8 Pin=U1-T8
+Added Pin To Net: NetName=DDR_A8 Pin=U2-P6
+Added Net: Name=DDR_A8
+Added Pin To Net: NetName=DDR_A9 Pin=R23-1
+Added Pin To Net: NetName=DDR_A9 Pin=U1-R3
+Added Pin To Net: NetName=DDR_A9 Pin=U2-N4
+Added Net: Name=DDR_A9
+Added Pin To Net: NetName=DDR_A10 Pin=R25-1
+Added Pin To Net: NetName=DDR_A10 Pin=U1-L7
+Added Pin To Net: NetName=DDR_A10 Pin=U2-J1
+Added Net: Name=DDR_A10
+Added Pin To Net: NetName=DDR_A11 Pin=R27-1
+Added Pin To Net: NetName=DDR_A11 Pin=U1-R7
+Added Pin To Net: NetName=DDR_A11 Pin=U2-L2
+Added Net: Name=DDR_A11
+Added Pin To Net: NetName=DDR_A12 Pin=R6-1
+Added Pin To Net: NetName=DDR_A12 Pin=U1-N7
+Added Pin To Net: NetName=DDR_A12 Pin=U2-M2
+Added Net: Name=DDR_A12
+Added Pin To Net: NetName=DDR_A13 Pin=R8-1
+Added Pin To Net: NetName=DDR_A13 Pin=U1-T3
+Added Pin To Net: NetName=DDR_A13 Pin=U2-K2
+Added Net: Name=DDR_A13
+Added Pin To Net: NetName=DDR_A14 Pin=R10-1
+Added Pin To Net: NetName=DDR_A14 Pin=U1-T7
+Added Pin To Net: NetName=DDR_A14 Pin=U2-K1
+Added Net: Name=DDR_A14
+Added Pin To Net: NetName=DDR_BA0 Pin=R12-1
+Added Pin To Net: NetName=DDR_BA0 Pin=U1-M2
+Added Pin To Net: NetName=DDR_BA0 Pin=U2-M6
+Added Net: Name=DDR_BA0
+Added Pin To Net: NetName=DDR_BA1 Pin=R14-1
+Added Pin To Net: NetName=DDR_BA1 Pin=U1-N8
+Added Pin To Net: NetName=DDR_BA1 Pin=U2-R1
+Added Net: Name=DDR_BA1
+Added Pin To Net: NetName=DDR_BA2 Pin=R16-1
+Added Pin To Net: NetName=DDR_BA2 Pin=U1-M3
+Added Pin To Net: NetName=DDR_BA2 Pin=U2-N6
+Added Net: Name=DDR_BA2
+Added Pin To Net: NetName=DDR_CASn Pin=R22-1
+Added Pin To Net: NetName=DDR_CASn Pin=U1-K3
+Added Pin To Net: NetName=DDR_CASn Pin=U2-R5
+Added Net: Name=DDR_CASn
+Added Pin To Net: NetName=DDR_CKE Pin=R24-1
+Added Pin To Net: NetName=DDR_CKE Pin=U1-K9
+Added Pin To Net: NetName=DDR_CKE Pin=U2-L3
+Added Net: Name=DDR_CKE
+Added Pin To Net: NetName=DDR_CLK_N Pin=R29-2
+Added Pin To Net: NetName=DDR_CLK_N Pin=U1-K7
+Added Pin To Net: NetName=DDR_CLK_N Pin=U2-N2
+Added Net: Name=DDR_CLK_N
+Added Pin To Net: NetName=DDR_CLK_P Pin=R29-1
+Added Pin To Net: NetName=DDR_CLK_P Pin=U1-J7
+Added Pin To Net: NetName=DDR_CLK_P Pin=U2-N3
+Added Net: Name=DDR_CLK_P
+Added Pin To Net: NetName=DDR_CSn Pin=R28-1
+Added Pin To Net: NetName=DDR_CSn Pin=U1-L2
+Added Pin To Net: NetName=DDR_CSn Pin=U2-R2
+Added Net: Name=DDR_CSn
+Added Pin To Net: NetName=DDR_DQ0 Pin=U1-E3
+Added Pin To Net: NetName=DDR_DQ0 Pin=U2-D4
+Added Net: Name=DDR_DQ0
+Added Pin To Net: NetName=DDR_DQ1 Pin=U1-F7
+Added Pin To Net: NetName=DDR_DQ1 Pin=U2-A2
+Added Net: Name=DDR_DQ1
+Added Pin To Net: NetName=DDR_DQ2 Pin=U1-F2
+Added Pin To Net: NetName=DDR_DQ2 Pin=U2-C4
+Added Net: Name=DDR_DQ2
+Added Pin To Net: NetName=DDR_DQ3 Pin=U1-F8
+Added Pin To Net: NetName=DDR_DQ3 Pin=U2-C1
+Added Net: Name=DDR_DQ3
+Added Pin To Net: NetName=DDR_DQ4 Pin=U1-H3
+Added Pin To Net: NetName=DDR_DQ4 Pin=U2-B4
+Added Net: Name=DDR_DQ4
+Added Pin To Net: NetName=DDR_DQ5 Pin=U1-H8
+Added Pin To Net: NetName=DDR_DQ5 Pin=U2-A4
+Added Net: Name=DDR_DQ5
+Added Pin To Net: NetName=DDR_DQ6 Pin=U1-G2
+Added Pin To Net: NetName=DDR_DQ6 Pin=U2-C3
+Added Net: Name=DDR_DQ6
+Added Pin To Net: NetName=DDR_DQ7 Pin=U1-H7
+Added Pin To Net: NetName=DDR_DQ7 Pin=U2-A3
+Added Net: Name=DDR_DQ7
+Added Pin To Net: NetName=DDR_DQ8 Pin=U1-D7
+Added Pin To Net: NetName=DDR_DQ8 Pin=U2-E1
+Added Net: Name=DDR_DQ8
+Added Pin To Net: NetName=DDR_DQ9 Pin=U1-C3
+Added Pin To Net: NetName=DDR_DQ9 Pin=U2-D1
+Added Net: Name=DDR_DQ9
+Added Pin To Net: NetName=DDR_DQ10 Pin=U1-C8
+Added Pin To Net: NetName=DDR_DQ10 Pin=U2-E2
+Added Net: Name=DDR_DQ10
+Added Pin To Net: NetName=DDR_DQ11 Pin=U1-C2
+Added Pin To Net: NetName=DDR_DQ11 Pin=U2-E3
+Added Net: Name=DDR_DQ11
+Added Pin To Net: NetName=DDR_DQ12 Pin=U1-A7
+Added Pin To Net: NetName=DDR_DQ12 Pin=U2-F3
+Added Net: Name=DDR_DQ12
+Added Pin To Net: NetName=DDR_DQ13 Pin=U1-A2
+Added Pin To Net: NetName=DDR_DQ13 Pin=U2-G1
+Added Net: Name=DDR_DQ13
+Added Pin To Net: NetName=DDR_DQ14 Pin=U1-B8
+Added Pin To Net: NetName=DDR_DQ14 Pin=U2-H1
+Added Net: Name=DDR_DQ14
+Added Pin To Net: NetName=DDR_DQ15 Pin=U1-A3
+Added Pin To Net: NetName=DDR_DQ15 Pin=U2-H2
+Added Net: Name=DDR_DQ15
+Added Pin To Net: NetName=DDR_DQM0 Pin=U1-E7
+Added Pin To Net: NetName=DDR_DQM0 Pin=U2-B1
+Added Net: Name=DDR_DQM0
+Added Pin To Net: NetName=DDR_DQM1 Pin=U1-D3
+Added Pin To Net: NetName=DDR_DQM1 Pin=U2-D3
+Added Net: Name=DDR_DQM1
+Added Pin To Net: NetName=DDR_DQS0_N Pin=U1-G3
+Added Pin To Net: NetName=DDR_DQS0_N Pin=U2-B2
+Added Net: Name=DDR_DQS0_N
+Added Pin To Net: NetName=DDR_DQS0_P Pin=U1-F3
+Added Pin To Net: NetName=DDR_DQS0_P Pin=U2-C2
+Added Net: Name=DDR_DQS0_P
+Added Pin To Net: NetName=DDR_DQS1_N Pin=U1-B7
+Added Pin To Net: NetName=DDR_DQS1_N Pin=U2-F2
+Added Net: Name=DDR_DQS1_N
+Added Pin To Net: NetName=DDR_DQS1_P Pin=U1-C7
+Added Pin To Net: NetName=DDR_DQS1_P Pin=U2-G2
+Added Net: Name=DDR_DQS1_P
+Added Pin To Net: NetName=DDR_ODT Pin=R26-1
+Added Pin To Net: NetName=DDR_ODT Pin=U1-K1
+Added Pin To Net: NetName=DDR_ODT Pin=U2-K3
+Added Net: Name=DDR_ODT
+Added Pin To Net: NetName=DDR_RASn Pin=R20-1
+Added Pin To Net: NetName=DDR_RASn Pin=U1-J3
+Added Pin To Net: NetName=DDR_RASn Pin=U2-R6
+Added Net: Name=DDR_RASn
+Added Pin To Net: NetName=DDR_RESETn Pin=R3-1
+Added Pin To Net: NetName=DDR_RESETn Pin=U1-T2
+Added Pin To Net: NetName=DDR_RESETn Pin=U2-L4
+Added Net: Name=DDR_RESETn
+Added Pin To Net: NetName=DDR_WEn Pin=R18-1
+Added Pin To Net: NetName=DDR_WEn Pin=U1-L3
+Added Pin To Net: NetName=DDR_WEn Pin=U2-R3
+Added Net: Name=DDR_WEn
+Added Pin To Net: NetName=DDR_ZQ0 Pin=R1-1
+Added Pin To Net: NetName=DDR_ZQ0 Pin=U1-L8
+Added Net: Name=DDR_ZQ0
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=GND Pin=P1-6
+Added Pin To Net: NetName=GND Pin=P2-4
+Added Pin To Net: NetName=GND Pin=P2-5
+Added Pin To Net: NetName=GND Pin=P2-6
+Added Pin To Net: NetName=GND Pin=P2-7
+Added Pin To Net: NetName=GND Pin=R1-2
+Added Pin To Net: NetName=GND Pin=R2-1
+Added Pin To Net: NetName=GND Pin=R3-2
+Added Pin To Net: NetName=GND Pin=R40-1
+Added Pin To Net: NetName=GND Pin=R41-1
+Added Pin To Net: NetName=GND Pin=U1-A9
+Added Pin To Net: NetName=GND Pin=U1-B1
+Added Pin To Net: NetName=GND Pin=U1-B3
+Added Pin To Net: NetName=GND Pin=U1-B9
+Added Pin To Net: NetName=GND Pin=U1-D1
+Added Pin To Net: NetName=GND Pin=U1-D8
+Added Pin To Net: NetName=GND Pin=U1-E1
+Added Pin To Net: NetName=GND Pin=U1-E2
+Added Pin To Net: NetName=GND Pin=U1-E8
+Added Pin To Net: NetName=GND Pin=U1-F9
+Added Pin To Net: NetName=GND Pin=U1-G1
+Added Pin To Net: NetName=GND Pin=U1-G8
+Added Pin To Net: NetName=GND Pin=U1-G9
+Added Pin To Net: NetName=GND Pin=U1-J2
+Added Pin To Net: NetName=GND Pin=U1-J8
+Added Pin To Net: NetName=GND Pin=U1-M1
+Added Pin To Net: NetName=GND Pin=U1-M9
+Added Pin To Net: NetName=GND Pin=U1-P1
+Added Pin To Net: NetName=GND Pin=U1-P9
+Added Pin To Net: NetName=GND Pin=U1-T1
+Added Pin To Net: NetName=GND Pin=U1-T9
+Added Pin To Net: NetName=GND Pin=U2-A1
+Added Pin To Net: NetName=GND Pin=U2-A11
+Added Pin To Net: NetName=GND Pin=U2-B8
+Added Pin To Net: NetName=GND Pin=U2-C5
+Added Pin To Net: NetName=GND Pin=U2-C15
+Added Pin To Net: NetName=GND Pin=U2-D2
+Added Pin To Net: NetName=GND Pin=U2-D12
+Added Pin To Net: NetName=GND Pin=U2-E5
+Added Pin To Net: NetName=GND Pin=U2-E7
+Added Pin To Net: NetName=GND Pin=U2-E9
+Added Pin To Net: NetName=GND Pin=U2-F8
+Added Pin To Net: NetName=GND Pin=U2-F10
+Added Pin To Net: NetName=GND Pin=U2-G3
+Added Pin To Net: NetName=GND Pin=U2-G5
+Added Pin To Net: NetName=GND Pin=U2-G13
+Added Pin To Net: NetName=GND Pin=U2-H6
+Added Pin To Net: NetName=GND Pin=U2-H8
+Added Pin To Net: NetName=GND Pin=U2-H10
+Added Pin To Net: NetName=GND Pin=U2-J5
+Added Pin To Net: NetName=GND Pin=U2-J9
+Added Pin To Net: NetName=GND Pin=U2-K4
+Added Pin To Net: NetName=GND Pin=U2-K7
+Added Pin To Net: NetName=GND Pin=U2-K10
+Added Pin To Net: NetName=GND Pin=U2-K14
+Added Pin To Net: NetName=GND Pin=U2-L1
+Added Pin To Net: NetName=GND Pin=U2-L5
+Added Pin To Net: NetName=GND Pin=U2-L11
+Added Pin To Net: NetName=GND Pin=U2-M8
+Added Pin To Net: NetName=GND Pin=U2-N5
+Added Pin To Net: NetName=GND Pin=U2-N15
+Added Pin To Net: NetName=GND Pin=U2-P2
+Added Pin To Net: NetName=GND Pin=U2-P12
+Added Pin To Net: NetName=GND Pin=U2-R9
+Added Net: Name=GND
+Added Pin To Net: NetName=IO_L23_35_SPI_CLK Pin=U2-E11
+Added Net: Name=IO_L23_35_SPI_CLK
+Added Pin To Net: NetName=IO_L23_35_SPI_ENB Pin=U2-E12
+Added Net: Name=IO_L23_35_SPI_ENB
+Added Pin To Net: NetName=IO_L24_35_SPI_DI Pin=U2-E13
+Added Net: Name=IO_L24_35_SPI_DI
+Added Pin To Net: NetName=IO_L24_35_SPI_DO Pin=U2-F12
+Added Net: Name=IO_L24_35_SPI_DO
+Added Pin To Net: NetName=NetC5_2 Pin=C5-2
+Added Pin To Net: NetName=NetC5_2 Pin=C6-2
+Added Pin To Net: NetName=NetC5_2 Pin=U2-F6
+Added Pin To Net: NetName=NetC5_2 Pin=U2-J7
+Added Net: Name=NetC5_2
+Added Pin To Net: NetName=NetD1_C Pin=R36-2
+Added Net: Name=NetD1_C
+Added Pin To Net: NetName=NetD2_C Pin=R49-2
+Added Net: Name=NetD2_C
+Added Pin To Net: NetName=NetR2_2 Pin=R2-2
+Added Pin To Net: NetName=NetR2_2 Pin=U2-H3
+Added Net: Name=NetR2_2
+Added Pin To Net: NetName=NetR4_2 Pin=R4-2
+Added Pin To Net: NetName=NetR4_2 Pin=U2-J3
+Added Net: Name=NetR4_2
+Added Pin To Net: NetName=NetR35_1 Pin=R35-1
+Added Net: Name=NetR35_1
+Added Pin To Net: NetName=NetR36_1 Pin=R36-1
+Added Net: Name=NetR36_1
+Added Pin To Net: NetName=NetR37_1 Pin=R37-1
+Added Pin To Net: NetName=NetR37_1 Pin=U2-K6
+Added Net: Name=NetR37_1
+Added Pin To Net: NetName=NetR38_1 Pin=R38-1
+Added Pin To Net: NetName=NetR38_1 Pin=U2-D5
+Added Net: Name=NetR38_1
+Added Pin To Net: NetName=NetR39_1 Pin=R39-1
+Added Pin To Net: NetName=NetR39_1 Pin=R40-2
+Added Pin To Net: NetName=NetR39_1 Pin=R41-2
+Added Pin To Net: NetName=NetR39_1 Pin=U2-G7
+Added Net: Name=NetR39_1
+Added Pin To Net: NetName=NetR42_2 Pin=R42-2
+Added Pin To Net: NetName=NetR42_2 Pin=U2-C9
+Added Net: Name=NetR42_2
+Added Pin To Net: NetName=NetR45_1 Pin=R45-1
+Added Pin To Net: NetName=NetR45_1 Pin=R46-1
+Added Net: Name=NetR45_1
+Added Pin To Net: NetName=NetR49_1 Pin=R49-1
+Added Net: Name=NetR49_1
+Added Pin To Net: NetName=NetU2_A6 Pin=U2-A6
+Added Pin To Net: NetName=NetU2_A6 Pin=U2-D7
+Added Net: Name=NetU2_A6
+Added Pin To Net: NetName=NetU2_B3 Pin=U2-B3
+Added Pin To Net: NetName=NetU2_B3 Pin=U2-E4
+Added Pin To Net: NetName=NetU2_B3 Pin=U2-F1
+Added Pin To Net: NetName=NetU2_B3 Pin=U2-J2
+Added Pin To Net: NetName=NetU2_B3 Pin=U2-M3
+Added Pin To Net: NetName=NetU2_B3 Pin=U2-R4
+Added Net: Name=NetU2_B3
+Added Pin To Net: NetName=NetU2_B13 Pin=U2-B13
+Added Pin To Net: NetName=NetU2_B13 Pin=U2-C10
+Added Pin To Net: NetName=NetU2_B13 Pin=U2-E14
+Added Net: Name=NetU2_B13
+Added Pin To Net: NetName=NetU2_E10 Pin=U2-E10
+Added Pin To Net: NetName=NetU2_E10 Pin=U2-F9
+Added Pin To Net: NetName=NetU2_E10 Pin=U2-G10
+Added Pin To Net: NetName=NetU2_E10 Pin=U2-J10
+Added Pin To Net: NetName=NetU2_E10 Pin=U2-L10
+Added Net: Name=NetU2_E10
+Added Pin To Net: NetName=NetU2_F11 Pin=U2-F11
+Added Pin To Net: NetName=NetU2_F11 Pin=U2-H15
+Added Net: Name=NetU2_F11
+Added Pin To Net: NetName=NetU2_G6 Pin=U2-G6
+Added Pin To Net: NetName=NetU2_G6 Pin=U2-H5
+Added Pin To Net: NetName=NetU2_G6 Pin=U2-K5
+Added Net: Name=NetU2_G6
+Added Pin To Net: NetName=NetU2_H9 Pin=U2-H9
+Added Pin To Net: NetName=NetU2_H9 Pin=U2-J8
+Added Pin To Net: NetName=NetU2_H9 Pin=U2-K9
+Added Net: Name=NetU2_H9
+Added Pin To Net: NetName=NetU2_J6 Pin=U2-J6
+Added Pin To Net: NetName=NetU2_J6 Pin=U2-L6
+Added Net: Name=NetU2_J6
+Added Pin To Net: NetName=NetU2_J12 Pin=U2-J12
+Added Pin To Net: NetName=NetU2_J12 Pin=U2-M13
+Added Pin To Net: NetName=NetU2_J12 Pin=U2-N10
+Added Pin To Net: NetName=NetU2_J12 Pin=U2-P7
+Added Pin To Net: NetName=NetU2_J12 Pin=U2-R14
+Added Net: Name=NetU2_J12
+Added Pin To Net: NetName=NetU2_M7 Pin=U2-M7
+Added Net: Name=NetU2_M7
+Added Pin To Net: NetName=PS-SRST# Pin=R43-2
+Added Pin To Net: NetName=PS-SRST# Pin=U2-B11
+Added Net: Name=PS-SRST#
+Added Pin To Net: NetName=PS_CLK_500 Pin=R44-1
+Added Pin To Net: NetName=PS_CLK_500 Pin=R44-2
+Added Pin To Net: NetName=PS_CLK_500 Pin=U2-C7
+Added Net: Name=PS_CLK_500
+Added Pin To Net: NetName=PS_GPIO0 Pin=U2-D8
+Added Net: Name=PS_GPIO0
+Added Pin To Net: NetName=PS_GPIO1 Pin=U2-B10
+Added Net: Name=PS_GPIO1
+Added Pin To Net: NetName=PS_GPIO2 Pin=U2-D6
+Added Net: Name=PS_GPIO2
+Added Pin To Net: NetName=PS_GPIO3 Pin=U2-B5
+Added Net: Name=PS_GPIO3
+Added Pin To Net: NetName=PS_GPIO4 Pin=U2-C13
+Added Net: Name=PS_GPIO4
+Added Pin To Net: NetName=PS_GPIO5 Pin=U2-D13
+Added Net: Name=PS_GPIO5
+Added Pin To Net: NetName=PS_GPIO6 Pin=U2-B12
+Added Net: Name=PS_GPIO6
+Added Pin To Net: NetName=PS_MIO01_500_QSPI0_SS_B Pin=U2-A5
+Added Net: Name=PS_MIO01_500_QSPI0_SS_B
+Added Pin To Net: NetName=PS_MIO02_500_QSPI0_IO0 Pin=U2-A8
+Added Net: Name=PS_MIO02_500_QSPI0_IO0
+Added Pin To Net: NetName=PS_MIO03_500_QSPI0_IO1 Pin=U2-A7
+Added Net: Name=PS_MIO03_500_QSPI0_IO1
+Added Pin To Net: NetName=PS_MIO04_500_QSPI0_IO2 Pin=U2-C8
+Added Net: Name=PS_MIO04_500_QSPI0_IO2
+Added Pin To Net: NetName=PS_MIO05_500_QSPI0_IO3 Pin=P2-3
+Added Pin To Net: NetName=PS_MIO05_500_QSPI0_IO3 Pin=U2-A9
+Added Net: Name=PS_MIO05_500_QSPI0_IO3
+Added Pin To Net: NetName=PS_MIO06_500_QSPI0_SCLK Pin=U2-A10
+Added Net: Name=PS_MIO06_500_QSPI0_SCLK
+Added Pin To Net: NetName=PS_MIO07_500_USB_RESET_B Pin=R47-2
+Added Pin To Net: NetName=PS_MIO07_500_USB_RESET_B Pin=U2-A12
+Added Net: Name=PS_MIO07_500_USB_RESET_B
+Added Pin To Net: NetName=PS_MIO28_501_USB0_D4 Pin=U2-A15
+Added Net: Name=PS_MIO28_501_USB0_D4
+Added Pin To Net: NetName=PS_MIO29_501_USB0_DIR Pin=U2-D11
+Added Net: Name=PS_MIO29_501_USB0_DIR
+Added Pin To Net: NetName=PS_MIO30_501_USB0_STP Pin=U2-B15
+Added Net: Name=PS_MIO30_501_USB0_STP
+Added Pin To Net: NetName=PS_MIO31_501_USB0_NXT Pin=U2-C12
+Added Net: Name=PS_MIO31_501_USB0_NXT
+Added Pin To Net: NetName=PS_MIO32_501_USB0_D0 Pin=U2-E15
+Added Net: Name=PS_MIO32_501_USB0_D0
+Added Pin To Net: NetName=PS_MIO33_501_USB0_D1 Pin=U2-C11
+Added Net: Name=PS_MIO33_501_USB0_D1
+Added Pin To Net: NetName=PS_MIO34_501_USB0_D2 Pin=U2-D15
+Added Net: Name=PS_MIO34_501_USB0_D2
+Added Pin To Net: NetName=PS_MIO35_501_USB0_D3 Pin=U2-A14
+Added Net: Name=PS_MIO35_501_USB0_D3
+Added Pin To Net: NetName=PS_MIO36_501_USB0_CLK Pin=U2-B14
+Added Net: Name=PS_MIO36_501_USB0_CLK
+Added Pin To Net: NetName=PS_MIO37_501_USB0_D5 Pin=U2-C14
+Added Net: Name=PS_MIO37_501_USB0_D5
+Added Pin To Net: NetName=PS_MIO38_501_USB0_D6 Pin=U2-A13
+Added Net: Name=PS_MIO38_501_USB0_D6
+Added Pin To Net: NetName=PS_MIO39_501_USB0_D7 Pin=U2-D14
+Added Net: Name=PS_MIO39_501_USB0_D7
+Added Pin To Net: NetName=SRST Pin=P1-7
+Added Pin To Net: NetName=SRST Pin=R30-1
+Added Pin To Net: NetName=SRST Pin=R35-2
+Added Net: Name=SRST
+Added Net: Name=Standby
+Added Pin To Net: NetName=TCK Pin=P1-3
+Added Pin To Net: NetName=TCK Pin=R33-1
+Added Pin To Net: NetName=TCK Pin=U2-G9
+Added Net: Name=TCK
+Added Pin To Net: NetName=TDI Pin=P1-5
+Added Pin To Net: NetName=TDI Pin=R31-1
+Added Pin To Net: NetName=TDI Pin=U2-L7
+Added Net: Name=TDI
+Added Pin To Net: NetName=TDO Pin=P1-4
+Added Pin To Net: NetName=TDO Pin=R32-1
+Added Pin To Net: NetName=TDO Pin=U2-L8
+Added Net: Name=TDO
+Added Pin To Net: NetName=TMS Pin=P1-2
+Added Pin To Net: NetName=TMS Pin=R34-1
+Added Pin To Net: NetName=TMS Pin=U2-L9
+Added Net: Name=TMS
+Added Pin To Net: NetName=UART_RX@ZYNQ Pin=P2-1
+Added Pin To Net: NetName=UART_RX@ZYNQ Pin=U2-C6
+Added Net: Name=UART_RX@ZYNQ
+Added Pin To Net: NetName=UART_TX@ZYNQ Pin=P2-2
+Added Pin To Net: NetName=UART_TX@ZYNQ Pin=U2-B7
+Added Net: Name=UART_TX@ZYNQ
+Added Pin To Net: NetName=USR_BTN Pin=R48-2
+Added Pin To Net: NetName=USR_BTN Pin=U2-B9
+Added Net: Name=USR_BTN
+Added Pin To Net: NetName=USR_LED Pin=U2-D10
+Added Net: Name=USR_LED
+Added Pin To Net: NetName=VDD_1.8V Pin=R48-1
+Added Net: Name=VDD_1.8V
+Added Pin To Net: NetName=VDDIO_500_PS Pin=C8-1
+Added Pin To Net: NetName=VDDIO_500_PS Pin=R42-1
+Added Net: Name=VDDIO_500_PS
+Added Pin To Net: NetName=VDDIO_501_PS Pin=R43-1
+Added Pin To Net: NetName=VDDIO_501_PS Pin=R47-1
+Added Net: Name=VDDIO_501_PS
+Added Pin To Net: NetName=VMODE_0 Pin=R45-2
+Added Pin To Net: NetName=VMODE_0 Pin=U2-D9
+Added Net: Name=VMODE_0
+Added Pin To Net: NetName=VMODE_1 Pin=R46-2
+Added Pin To Net: NetName=VMODE_1 Pin=U2-B6
+Added Net: Name=VMODE_1
+Added Pin To Net: NetName=VREF Pin=P1-1
+Added Pin To Net: NetName=VREF Pin=R30-2
+Added Pin To Net: NetName=VREF Pin=R31-2
+Added Pin To Net: NetName=VREF Pin=R32-2
+Added Pin To Net: NetName=VREF Pin=R33-2
+Added Pin To Net: NetName=VREF Pin=R34-2
+Added Pin To Net: NetName=VREF Pin=R37-2
+Added Pin To Net: NetName=VREF Pin=R38-2
+Added Net: Name=VREF
+Added Pin To Net: NetName=VTT_0P75 Pin=C4-1
+Added Pin To Net: NetName=VTT_0P75 Pin=R5-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R6-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R7-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R8-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R9-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R10-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R11-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R12-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R13-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R14-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R15-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R16-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R17-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R18-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R19-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R20-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R21-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R22-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R23-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R24-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R25-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R26-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R27-2
+Added Pin To Net: NetName=VTT_0P75 Pin=R28-2
+Added Net: Name=VTT_0P75
+Added Pin To Net: NetName=VTTVREF Pin=C1-1
+Added Pin To Net: NetName=VTTVREF Pin=C2-1
+Added Pin To Net: NetName=VTTVREF Pin=C3-1
+Added Pin To Net: NetName=VTTVREF Pin=U1-H1
+Added Pin To Net: NetName=VTTVREF Pin=U1-M8
+Added Pin To Net: NetName=VTTVREF Pin=U2-F4
+Added Net: Name=VTTVREF
+Added Pin To Net: NetName=XADC_VCC Pin=C5-1
+Added Pin To Net: NetName=XADC_VCC Pin=C6-1
+Added Pin To Net: NetName=XADC_VCC Pin=R39-2
+Added Net: Name=XADC_VCC
+Added Class: Name=MT41K256M16TW-093_P
+Added Class: Name=XC7Z010-1CLG225I
+Added Differential Pair: Name=DDR_CLK
+Added Differential Pair: Name=DDR_DQS0
+Added Differential Pair: Name=DDR_DQS1
+Added Room: Name=MT41K256M16TW-093_P
+Added Room: Name=XC7Z010-1CLG225I

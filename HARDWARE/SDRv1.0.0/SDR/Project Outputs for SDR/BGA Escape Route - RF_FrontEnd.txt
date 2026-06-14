@@ -1,0 +1,60 @@
+BGA Escape Route
+Filename     : D:\Projects_Altium\SDR-Hardware\HARDWARE\SDRv1.0.0\SDR\RF_FrontEnd.PcbDoc
+Date         : 10/6/2026
+Time         : 3:51:09 p. m.
+Time Elapsed : 00:00:00
+
+U1
+    Pad U1-R2(78.898mm,57.274mm) on L1-TOP(Sign) on Net DDR_A7
+    Pad U1-R8(74.098mm,57.274mm) on L1-TOP(Sign) on Net DDR_A6
+    Pad U1-B2(78.898mm,46.874mm) on L1-TOP(Sign) on Net 1.35V
+    Pad U1-B8(74.098mm,46.874mm) on L1-TOP(Sign) on Net DDR_DQ14
+    Pad U1-R3(78.098mm,57.274mm) on L1-TOP(Sign) on Net DDR_A9
+    Pad U1-R7(74.898mm,57.274mm) on L1-TOP(Sign) on Net DDR_A11
+    Pad U1-B3(78.098mm,46.874mm) on L1-TOP(Sign) on Net GND
+    Pad U1-P2(78.898mm,56.474mm) on L1-TOP(Sign) on Net DDR_A5
+    Pad U1-P8(74.098mm,56.474mm) on L1-TOP(Sign) on Net DDR_A4
+    Pad U1-C2(78.898mm,47.674mm) on L1-TOP(Sign) on Net DDR_DQ11
+    Pad U1-C8(74.098mm,47.674mm) on L1-TOP(Sign) on Net DDR_DQ10
+    Pad U1-P3(78.098mm,56.474mm) on L1-TOP(Sign) on Net DDR_A2
+    Pad U1-P7(74.898mm,56.474mm) on L1-TOP(Sign) on Net DDR_A1
+    Pad U1-C3(78.098mm,47.674mm) on L1-TOP(Sign) on Net DDR_DQ9
+    Pad U1-N2(78.898mm,55.674mm) on L1-TOP(Sign) on Net DDR_A3
+    Pad U1-N8(74.098mm,55.674mm) on L1-TOP(Sign) on Net DDR_BA1
+    Pad U1-D2(78.898mm,48.474mm) on L1-TOP(Sign) on Net 1.35V
+    Pad U1-D8(74.098mm,48.474mm) on L1-TOP(Sign) on Net GND
+    Pad U1-N3(78.098mm,55.674mm) on L1-TOP(Sign) on Net DDR_A0
+    Pad U1-N7(74.898mm,55.674mm) on L1-TOP(Sign) on Net DDR_A12
+    Pad U1-D3(78.098mm,48.474mm) on L1-TOP(Sign) on Net DDR_DQM1
+    Pad U1-D7(74.898mm,48.474mm) on L1-TOP(Sign) on Net DDR_DQ8
+    Pad U1-L1(79.698mm,54.074mm) on L1-TOP(Sign) on  No Net 
+    Pad U1-L9(73.298mm,54.074mm) on L1-TOP(Sign) on  No Net 
+    Pad U1-M2(78.898mm,54.874mm) on L1-TOP(Sign) on Net DDR_BA0
+    Pad U1-M8(74.098mm,54.874mm) on L1-TOP(Sign) on Net VTTVREF
+    Pad U1-E8(74.098mm,49.274mm) on L1-TOP(Sign) on Net GND
+    Pad U1-M3(78.098mm,54.874mm) on L1-TOP(Sign) on Net DDR_BA2
+    Pad U1-M7(74.898mm,54.874mm) on L1-TOP(Sign) on  No Net 
+    Pad U1-J1(79.698mm,52.474mm) on L1-TOP(Sign) on  No Net 
+    Pad U1-J9(73.298mm,52.474mm) on L1-TOP(Sign) on  No Net 
+    Pad U1-E3(78.098mm,49.274mm) on L1-TOP(Sign) on Net DDR_DQ0
+    Pad U1-E7(74.898mm,49.274mm) on L1-TOP(Sign) on Net DDR_DQM0
+    Pad U1-L2(78.898mm,54.074mm) on L1-TOP(Sign) on Net DDR_CSn
+    Pad U1-L8(74.098mm,54.074mm) on L1-TOP(Sign) on Net DDR_ZQ0
+    Pad U1-F2(78.898mm,50.074mm) on L1-TOP(Sign) on Net DDR_DQ2
+    Pad U1-F8(74.098mm,50.074mm) on L1-TOP(Sign) on Net DDR_DQ3
+    Pad U1-K2(78.898mm,53.274mm) on L1-TOP(Sign) on Net 1.35V
+    Pad U1-K8(74.098mm,53.274mm) on L1-TOP(Sign) on Net 1.35V
+    Pad U1-G2(78.898mm,50.874mm) on L1-TOP(Sign) on Net DDR_DQ6
+    Pad U1-L3(78.098mm,54.074mm) on L1-TOP(Sign) on Net DDR_WEn
+    Pad U1-L7(74.898mm,54.074mm) on L1-TOP(Sign) on Net DDR_A10
+    Pad U1-F7(74.898mm,50.074mm) on L1-TOP(Sign) on Net DDR_DQ1
+    Pad U1-J2(78.898mm,52.474mm) on L1-TOP(Sign) on Net GND
+    Pad U1-J8(74.098mm,52.474mm) on L1-TOP(Sign) on Net GND
+    Pad U1-H2(78.898mm,51.674mm) on L1-TOP(Sign) on Net 1.35V
+    Pad U1-H8(74.098mm,51.674mm) on L1-TOP(Sign) on Net DDR_DQ5
+    Pad U1-K3(78.098mm,53.274mm) on L1-TOP(Sign) on Net DDR_CASn
+    Pad U1-G7(74.898mm,50.874mm) on L1-TOP(Sign) on Net 1.35V
+    Pad U1-J3(78.098mm,52.474mm) on L1-TOP(Sign) on Net DDR_RASn
+    Pad U1-H3(78.098mm,51.674mm) on L1-TOP(Sign) on Net DDR_DQ4
+    Pad U1-H7(74.898mm,51.674mm) on L1-TOP(Sign) on Net DDR_DQ7
+count : 52

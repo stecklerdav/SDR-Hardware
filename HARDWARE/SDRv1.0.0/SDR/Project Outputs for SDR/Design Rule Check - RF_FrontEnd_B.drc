@@ -1,0 +1,571 @@
+Protel Design System Design Rule Check
+PCB File : D:\Projects_Altium\SDR-Hardware\HARDWARE\SDRv1.0.0\SDR\RF_FrontEnd_B.PcbDoc
+Date     : 11/6/2026
+Time     : 11:13:02 p. m.
+
+ERROR : More than 500 violations detected, DRC was stopped
+
+Processing Rule : Clearance Constraint (Gap=0.1mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net VTTVREF Between Pad C2-1(257.568mm,16.891mm) on L1-TOP(Sign) And Pad C1-1(261.886mm,16.891mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C2-2(259.068mm,16.891mm) on L1-TOP(Sign) And Pad C1-2(263.386mm,16.891mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTTVREF Between Pad C3-1(230.009mm,38.989mm) on L1-TOP(Sign) And Pad C2-1(257.568mm,16.891mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R1-2(254.35mm,17.399mm) on L1-TOP(Sign) And Pad C2-2(259.068mm,16.891mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTTVREF Between Via (73.698mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad C3-1(230.009mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P1-6(226.695mm,35.941mm) on Multi-Layer And Pad C3-2(231.509mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C3-2(231.509mm,38.989mm) on L1-TOP(Sign) And Pad R2-1(245.014mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad C4-1(107.327mm,16.891mm) on L1-TOP(Sign) And Pad R27-2(111.252mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C4-2(108.827mm,16.891mm) on L1-TOP(Sign) And Pad P2-4(113.792mm,30.861mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net XADC_VCC Between Pad C5-1(205.625mm,38.989mm) on L1-TOP(Sign) And Pad C6-1(209.943mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net XADC_VCC Between Pad R39-2(171.958mm,39.466mm) on L1-TOP(Sign) And Pad C5-1(205.625mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetC5_2 Between Pad C5-2(207.125mm,38.989mm) on L1-TOP(Sign) And Pad C6-2(211.443mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetC5_2 Between Via (56.991mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad C5-2(207.125mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C8-2(154.039mm,38.989mm) on L1-TOP(Sign) And Pad C7-2(158.357mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C7-2(158.357mm,38.989mm) on L1-TOP(Sign) And Pad R40-1(160.782mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VDDIO_500_PS Between Pad R42-1(140.462mm,38.766mm) on L1-TOP(Sign) And Pad C8-1(152.539mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P2-7(113.792mm,38.481mm) on Multi-Layer And Pad C8-2(154.039mm,38.989mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VREF Between Pad P1-1(226.695mm,23.241mm) on Multi-Layer And Pad R30-2(233.934mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net TMS Between Pad P1-2(226.695mm,25.781mm) on Multi-Layer And Pad R34-1(256.794mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net TMS Between Via (53.791mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad P1-2(226.695mm,25.781mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TCK Between Pad P1-3(226.695mm,28.321mm) on Multi-Layer And Pad R33-1(250.952mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net TCK Between Via (53.791mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad P1-3(226.695mm,28.321mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TDO Between Pad P1-4(226.695mm,30.861mm) on Multi-Layer And Pad R32-1(245.11mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net TDO Between Via (54.591mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad P1-4(226.695mm,30.861mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TDI Between Pad P1-5(226.695mm,33.401mm) on Multi-Layer And Pad R31-1(239.776mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net TDI Between Via (56.191mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad P1-5(226.695mm,33.401mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R41-1(166.624mm,38.766mm) on L1-TOP(Sign) And Pad P1-6(226.695mm,35.941mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SRST Between Pad P1-7(226.695mm,38.481mm) on Multi-Layer And Pad R30-1(233.934mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net SRST Between Pad R35-2(219.71mm,39.466mm) on L1-TOP(Sign) And Pad P1-7(226.695mm,38.481mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net UART_RX@ZYNQ Between Via (56.991mm,44.914mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad P2-1(113.792mm,23.241mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net UART_TX@ZYNQ Between Via (56.191mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad P2-2(113.792mm,25.781mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net PS_MIO05_500_QSPI0_IO3 Between Via (53.791mm,43.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad P2-3(113.792mm,28.321mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P2-4(113.792mm,30.861mm) on Multi-Layer And Pad P2-5(113.792mm,33.401mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P2-5(113.792mm,33.401mm) on Multi-Layer And Pad P2-6(113.792mm,35.941mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P2-6(113.792mm,35.941mm) on Multi-Layer And Pad P2-7(113.792mm,38.481mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (80.098mm,46.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad P2-7(113.792mm,38.481mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net DDR_A14 Between Via (74.498mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R10-1(217.551mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R10-2(217.551mm,17.368mm) on L1-TOP(Sign) And Pad R7-2(224.124mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R9-2(214.218mm,17.399mm) on L1-TOP(Sign) And Pad R10-2(217.551mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_ZQ0 Between Via (73.698mm,54.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R1-1(253.65mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R11-2(202.565mm,17.368mm) on L1-TOP(Sign) And Pad R12-2(207.645mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R14-2(196.977mm,17.368mm) on L1-TOP(Sign) And Pad R11-2(202.565mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R3-2(250.032mm,17.399mm) on L1-TOP(Sign) And Pad R1-2(254.35mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_BA0 Between Via (79.298mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R12-1(207.645mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R12-2(207.645mm,17.368mm) on L1-TOP(Sign) And Pad R9-2(214.218mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A4 Between Via (73.698mm,56.899mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R13-1(191.389mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R13-2(191.389mm,17.368mm) on L1-TOP(Sign) And Pad R14-2(196.977mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R16-2(185.801mm,17.368mm) on L1-TOP(Sign) And Pad R13-2(191.389mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_BA1 Between Via (73.698mm,56.099mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R14-1(196.977mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A5 Between Via (79.298mm,56.899mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R15-1(180.213mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R15-2(180.213mm,17.368mm) on L1-TOP(Sign) And Pad R16-2(185.801mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R18-2(174.498mm,17.368mm) on L1-TOP(Sign) And Pad R15-2(180.213mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_BA2 Between Via (78.498mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R16-1(185.801mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A6 Between Via (73.698mm,57.699mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R17-1(168.91mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R17-2(168.91mm,17.368mm) on L1-TOP(Sign) And Pad R18-2(174.498mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R20-2(163.068mm,17.368mm) on L1-TOP(Sign) And Pad R17-2(168.91mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_WEn Between Via (78.498mm,54.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R18-1(174.498mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A7 Between Via (79.298mm,57.699mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R19-1(157.48mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R19-2(157.48mm,17.368mm) on L1-TOP(Sign) And Pad R20-2(163.068mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R22-2(151.638mm,17.368mm) on L1-TOP(Sign) And Pad R19-2(157.48mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_RASn Between Via (78.498mm,52.899mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R20-1(163.068mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R2-1(245.014mm,17.399mm) on L1-TOP(Sign) And Pad R3-2(250.032mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A8 Between Via (73.698mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R21-1(146.304mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R21-2(146.304mm,17.368mm) on L1-TOP(Sign) And Pad R22-2(151.638mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R24-2(140.462mm,17.368mm) on L1-TOP(Sign) And Pad R21-2(146.304mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR2_2 Between Via (59.391mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R2-2(245.714mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_CASn Between Via (78.498mm,53.699mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R22-1(151.638mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A9 Between Via (78.498mm,57.699mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R23-1(134.62mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R23-2(134.62mm,17.368mm) on L1-TOP(Sign) And Pad R24-2(140.462mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R26-2(128.778mm,17.368mm) on L1-TOP(Sign) And Pad R23-2(134.62mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_CKE Between Pad U1-K9(73.298mm,53.299mm) on L1-TOP(Sign) And Pad R24-1(140.462mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A10 Between Via (74.498mm,54.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R25-1(122.936mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R25-2(122.936mm,17.368mm) on L1-TOP(Sign) And Pad R26-2(128.778mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R28-2(117.094mm,17.368mm) on L1-TOP(Sign) And Pad R25-2(122.936mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_ODT Between Via (80.098mm,53.699mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R26-1(128.778mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A11 Between Via (74.498mm,57.699mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R27-1(111.252mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R27-2(111.252mm,17.368mm) on L1-TOP(Sign) And Pad R28-2(117.094mm,17.368mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_CSn Between Via (79.298mm,54.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R28-1(117.094mm,16.668mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VREF Between Pad R30-2(233.934mm,39.466mm) on L1-TOP(Sign) And Pad R31-2(239.776mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VREF Between Pad R37-2(199.39mm,39.466mm) on L1-TOP(Sign) And Pad R30-2(233.934mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_RESETn Between Via (79.298mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R3-1(249.332mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VREF Between Pad R31-2(239.776mm,39.466mm) on L1-TOP(Sign) And Pad R32-2(245.11mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VREF Between Pad R32-2(245.11mm,39.466mm) on L1-TOP(Sign) And Pad R33-2(250.952mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VREF Between Pad R33-2(250.952mm,39.466mm) on L1-TOP(Sign) And Pad R34-2(256.794mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR37_1 Between Via (56.991mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R37-1(199.39mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VREF Between Pad R38-2(177.927mm,39.466mm) on L1-TOP(Sign) And Pad R37-2(199.39mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR38_1 Between Via (57.791mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R38-1(177.927mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR39_1 Between Pad R41-2(166.624mm,39.466mm) on L1-TOP(Sign) And Pad R39-1(171.958mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R40-1(160.782mm,38.766mm) on L1-TOP(Sign) And Pad R41-1(166.624mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR39_1 Between Pad R40-2(160.782mm,39.466mm) on L1-TOP(Sign) And Pad R41-2(166.624mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR39_1 Between Via (56.191mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R40-2(160.782mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR4_2 Between Via (59.391mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R4-2(241.396mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR42_2 Between Via (53.791mm,44.914mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R42-2(140.462mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VDDIO_501_PS Between Pad R47-1(117.094mm,38.766mm) on L1-TOP(Sign) And Pad R43-1(146.304mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net PS-SRST# Between Via (52.191mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R43-2(146.304mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net PS_CLK_500 Between Pad R44-1(134.62mm,38.766mm) on L1-TOP(Sign) And Pad R44-2(134.62mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net PS_CLK_500 Between Via (56.191mm,44.914mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R44-1(134.62mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetR45_1 Between Pad R46-1(122.936mm,38.766mm) on L1-TOP(Sign) And Pad R45-1(128.778mm,38.766mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VMODE_0 Between Via (53.791mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R45-2(128.778mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VMODE_1 Between Via (56.991mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R46-2(122.936mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net PS_MIO07_500_USB_RESET_B Between Via (51.391mm,43.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R47-2(117.094mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net USR_BTN Between Via (53.791mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R48-2(106.934mm,39.466mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R5-2(232.76mm,17.399mm) on L1-TOP(Sign) And Pad R6-2(237.078mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R8-2(228.442mm,17.399mm) on L1-TOP(Sign) And Pad R5-2(232.76mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A12 Between Via (74.498mm,56.099mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R6-1(236.378mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTT_0P75 Between Pad R7-2(224.124mm,17.399mm) on L1-TOP(Sign) And Pad R8-2(228.442mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A13 Between Via (78.498mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad R8-1(227.742mm,17.399mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQ15 Between Via (60.191mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad U1-A3(78.098mm,46.099mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (79.298mm,48.899mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad U1-D1(79.698mm,48.499mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-E1(79.698mm,49.299mm) on L1-TOP(Sign) And Pad U1-G1(79.698mm,50.899mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (79.298mm,52.899mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad U1-G1(79.698mm,50.899mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-G8(74.098mm,50.899mm) on L1-TOP(Sign) And Pad U1-J8(74.098mm,52.499mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-G9(73.298mm,50.899mm) on L1-TOP(Sign) And Via (73.698mm,50.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTTVREF Between Pad U1-M8(74.098mm,54.899mm) on L1-TOP(Sign) And Pad U1-H1(79.698mm,51.699mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_CKE Between Via (59.391mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad U1-K9(73.298mm,53.299mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (60.191mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad U2-A1(60.591mm,43.714mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-C15(49.391mm,45.314mm) on L1-TOP(Sign) And Via (51.391mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (54.591mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad U2-E7(55.791mm,46.914mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-E9(54.191mm,46.914mm) on L1-TOP(Sign) And Via (54.591mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-G5(57.391mm,48.514mm) on L1-TOP(Sign) And Pad U2-J5(57.391mm,50.114mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (56.991mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad U2-G5(57.391mm,48.514mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_F11 Between Pad U2-H15(49.391mm,49.314mm) on L1-TOP(Sign) And Via (52.191mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-H8(54.991mm,49.314mm) on L1-TOP(Sign) And Pad U2-H6(56.591mm,49.314mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-L5(57.391mm,51.714mm) on L1-TOP(Sign) And Via (57.791mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_B3 Between Via (58.591mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Pad U2-M3(58.991mm,52.514mm) on L1-TOP(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQ9 Between Track (60.591mm,46.114mm)(60.991mm,45.714mm) on L1-TOP(Sign) And Via (78.498mm,47.299mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Track (73.298mm,46.87mm)(73.298mm,46.899mm) on L1-TOP(Sign) And Via (73.698mm,48.099mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (48.991mm,53.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (49.791mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (48.991mm,53.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (51.391mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_B13 Between Via (49.791mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (50.591mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (49.791mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (50.591mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_J12 Between Via (49.791mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (50.591mm,52.914mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_B13 Between Via (50.591mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (52.991mm,44.914mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (50.591mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (51.391mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_J12 Between Via (50.591mm,52.914mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (51.391mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_J12 Between Via (50.591mm,52.914mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (52.991mm,53.714mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (51.391mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (52.191mm,43.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (51.391mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (53.791mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (52.191mm,43.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (54.591mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (52.191mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (52.991mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (52.191mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (54.591mm,52.914mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_E10 Between Via (52.991mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (52.991mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (52.991mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (53.791mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_E10 Between Via (52.991mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (52.991mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_E10 Between Via (52.991mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (53.791mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (52.991mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (52.991mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_E10 Between Via (52.991mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (52.991mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (52.991mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (53.791mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_J12 Between Via (52.991mm,53.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (56.191mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (53.791mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (54.591mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_H9 Between Via (53.791mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (53.791mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (53.791mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (54.591mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_H9 Between Via (53.791mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (54.591mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_A6 Between Via (56.191mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (56.991mm,43.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (56.191mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (57.791mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetC5_2 Between Via (56.191mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (56.991mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (56.191mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (56.991mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_G6 Between Via (56.991mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (57.791mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_J6 Between Via (56.991mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (56.991mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_BA0 Between Via (56.991mm,52.914mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (79.298mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_BA2 Between Via (56.991mm,53.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (78.498mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A8 Between Via (56.991mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.698mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_RASn Between Via (56.991mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (78.498mm,52.899mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (57.791mm,44.914mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (57.791mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (57.791mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (57.791mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (57.791mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (59.391mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_G6 Between Via (57.791mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (57.791mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (57.791mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (57.791mm,53.714mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (57.791mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (58.591mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A7 Between Via (57.791mm,52.914mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (79.298mm,57.699mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (57.791mm,53.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (60.191mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A6 Between Via (57.791mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.698mm,57.699mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_CASn Between Via (57.791mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (78.498mm,53.699mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_B3 Between Via (58.591mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (59.391mm,44.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_B3 Between Via (58.591mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (60.991mm,47.214mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net VTTVREF Between Via (58.591mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.698mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_RESETn Between Via (58.591mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (79.298mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A9 Between Via (58.591mm,53.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (78.498mm,57.699mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A5 Between Via (58.591mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (79.298mm,56.899mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_B3 Between Via (58.591mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (60.191mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQM1 Between Via (59.391mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (78.498mm,48.099mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQ11 Between Via (59.391mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (79.298mm,47.299mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQ12 Between Via (59.391mm,47.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (74.457mm,45.696mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (59.391mm,48.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (60.191mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_ODT Between Via (59.391mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (80.098mm,53.699mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A4 Between Via (59.391mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.698mm,56.899mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_WEn Between Via (59.391mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (78.498mm,54.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A12 Between Via (60.181mm,52.774mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (74.498mm,56.099mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (60.191mm,45.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (72.898mm,46.442mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQ10 Between Via (60.191mm,46.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.744mm,47.442mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net NetU2_B3 Between Via (60.191mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (60.991mm,47.214mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A13 Between Via (60.191mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (78.498mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A11 Between Via (60.191mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (74.498mm,57.699mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (60.191mm,54.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (60.991mm,52.114mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_CSn Between Via (60.191mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (79.298mm,54.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQ8 Between Via (60.969mm,46.511mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (74.484mm,48.085mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQ13 Between Via (60.991mm,48.214mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (79.298mm,45.699mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_DQ14 Between Via (60.991mm,49.714mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.698mm,46.442mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A10 Between Via (60.991mm,50.514mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (74.498mm,54.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_A14 Between Via (60.991mm,51.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (74.498mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net DDR_BA1 Between Via (60.991mm,55.314mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.698mm,56.099mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (72.898mm,45.696mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (72.898mm,46.442mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (72.898mm,45.696mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (78.498mm,46.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (72.898mm,49.699mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (72.898mm,50.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (72.898mm,49.699mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.698mm,48.899mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (72.898mm,50.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (72.898mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (72.898mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (72.898mm,56.899mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (72.898mm,56.899mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (72.898mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (73.698mm,48.099mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (73.698mm,48.899mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (78.498mm,46.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (80.098mm,46.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (79.298mm,52.899mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (80.098mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (80.098mm,46.499mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (80.098mm,48.099mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (80.098mm,48.099mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (80.098mm,48.899mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (80.098mm,55.299mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (80.098mm,56.899mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (80.098mm,56.899mm) from L1-TOP(Sign) to L10-BOT(Sign) And Via (80.098mm,58.499mm) from L1-TOP(Sign) to L10-BOT(Sign) 
+Rule Violations :215
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.254mm) (Max=0.254mm) (Preferred=0.254mm) (All)
+   Violation between Width Constraint: Track (48.991mm,43.314mm)(49.391mm,43.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,44.114mm)(49.391mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,44.914mm)(49.391mm,45.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,45.714mm)(49.391mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,46.514mm)(49.391mm,46.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,47.314mm)(49.391mm,47.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,48.114mm)(49.391mm,48.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,49.714mm)(49.391mm,49.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,50.514mm)(49.391mm,50.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,51.314mm)(49.391mm,50.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,52.114mm)(49.391mm,51.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,52.914mm)(49.391mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,53.714mm)(49.391mm,53.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,54.514mm)(49.391mm,54.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (48.991mm,55.314mm)(49.391mm,54.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,43.314mm)(50.191mm,43.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,44.114mm)(50.191mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,44.914mm)(50.191mm,45.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,45.714mm)(50.191mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,46.514mm)(50.191mm,46.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,47.314mm)(50.191mm,47.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,48.114mm)(50.191mm,48.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,49.714mm)(50.191mm,49.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,50.514mm)(50.191mm,50.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,51.314mm)(50.191mm,50.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,52.114mm)(50.191mm,51.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,52.914mm)(50.191mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,53.714mm)(50.191mm,53.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,54.514mm)(50.191mm,54.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (49.791mm,55.314mm)(50.191mm,54.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,43.314mm)(50.991mm,43.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,44.114mm)(50.991mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,44.914mm)(50.991mm,45.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,45.714mm)(50.991mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,46.514mm)(50.991mm,46.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,47.314mm)(50.991mm,47.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,48.114mm)(50.991mm,48.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,49.714mm)(50.991mm,49.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,50.514mm)(50.991mm,50.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,51.314mm)(50.991mm,50.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,52.114mm)(50.991mm,51.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,52.914mm)(50.991mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,53.714mm)(50.991mm,53.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,54.514mm)(50.991mm,54.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (50.591mm,55.314mm)(50.991mm,54.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,43.314mm)(51.791mm,43.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,44.114mm)(51.791mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,44.914mm)(51.791mm,45.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,45.714mm)(51.791mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,46.514mm)(51.791mm,46.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,47.314mm)(51.791mm,47.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,48.114mm)(51.791mm,48.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,49.714mm)(51.791mm,49.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,50.514mm)(51.791mm,50.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,51.314mm)(51.791mm,50.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,52.114mm)(51.791mm,51.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,52.914mm)(51.791mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,53.714mm)(51.791mm,53.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,54.514mm)(51.791mm,54.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (51.391mm,55.314mm)(51.791mm,54.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,43.314mm)(52.591mm,43.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,44.114mm)(52.591mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,44.914mm)(52.591mm,45.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,45.714mm)(52.591mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,46.514mm)(52.591mm,46.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,47.314mm)(52.591mm,47.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,48.114mm)(52.591mm,48.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,49.714mm)(52.591mm,49.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,50.514mm)(52.591mm,50.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,51.314mm)(52.591mm,50.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,52.114mm)(52.591mm,51.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,52.914mm)(52.591mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,53.714mm)(52.591mm,53.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,54.514mm)(52.591mm,54.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.191mm,55.314mm)(52.591mm,54.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,43.314mm)(53.391mm,43.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,44.114mm)(53.391mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,44.914mm)(53.391mm,45.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,45.714mm)(53.391mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,46.514mm)(53.391mm,46.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,47.314mm)(53.391mm,47.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,48.114mm)(53.391mm,48.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,49.714mm)(53.391mm,49.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,50.514mm)(53.391mm,50.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,51.314mm)(53.391mm,50.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,52.114mm)(53.391mm,51.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,52.914mm)(53.391mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,53.714mm)(53.391mm,53.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,54.514mm)(53.391mm,54.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (52.991mm,55.314mm)(53.391mm,54.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,43.314mm)(54.191mm,43.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,44.114mm)(54.191mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,44.914mm)(54.191mm,45.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,45.714mm)(54.191mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,46.514mm)(54.191mm,46.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,47.314mm)(54.191mm,47.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,48.114mm)(54.191mm,48.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,49.714mm)(54.191mm,49.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,50.514mm)(54.191mm,50.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,51.314mm)(54.191mm,50.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,52.114mm)(54.191mm,51.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,52.914mm)(54.191mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,53.714mm)(54.191mm,53.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,54.514mm)(54.191mm,54.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (53.791mm,55.314mm)(54.191mm,54.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,43.314mm)(54.991mm,43.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,44.114mm)(54.991mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,44.914mm)(54.991mm,45.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,45.714mm)(54.991mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,46.514mm)(54.991mm,46.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,47.314mm)(54.991mm,47.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,48.114mm)(54.991mm,48.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,49.714mm)(54.991mm,49.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,50.514mm)(54.991mm,50.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,51.314mm)(54.991mm,50.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,52.114mm)(54.991mm,51.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,52.914mm)(54.991mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,53.714mm)(54.991mm,53.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,54.514mm)(54.991mm,54.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (54.591mm,55.314mm)(54.991mm,54.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,43.714mm)(56.191mm,43.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,44.514mm)(56.191mm,44.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,45.314mm)(56.191mm,44.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,46.114mm)(56.191mm,45.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,46.914mm)(56.191mm,46.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,47.714mm)(56.191mm,47.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,48.514mm)(56.191mm,48.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,49.314mm)(56.191mm,49.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,50.114mm)(56.191mm,50.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,50.914mm)(56.191mm,51.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,51.714mm)(56.191mm,52.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,52.514mm)(56.191mm,52.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,53.314mm)(56.191mm,53.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,54.114mm)(56.191mm,54.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (55.791mm,54.914mm)(56.191mm,55.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,43.714mm)(56.991mm,43.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,44.514mm)(56.991mm,44.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,45.314mm)(56.991mm,44.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,46.114mm)(56.991mm,45.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,46.914mm)(56.991mm,46.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,47.714mm)(56.991mm,47.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,48.514mm)(56.991mm,48.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,49.314mm)(56.991mm,49.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,50.114mm)(56.991mm,50.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,50.914mm)(56.991mm,51.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,51.714mm)(56.991mm,52.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,52.514mm)(56.991mm,52.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,53.314mm)(56.991mm,53.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,54.114mm)(56.991mm,54.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (56.591mm,54.914mm)(56.991mm,55.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,43.714mm)(57.791mm,43.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,44.514mm)(57.791mm,44.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,45.314mm)(57.791mm,44.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,46.114mm)(57.791mm,45.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,46.914mm)(57.791mm,46.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,47.714mm)(57.791mm,47.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,48.514mm)(57.791mm,48.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,49.314mm)(57.791mm,49.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,50.114mm)(57.791mm,50.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,50.914mm)(57.791mm,51.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,51.714mm)(57.791mm,52.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,52.514mm)(57.791mm,52.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,53.314mm)(57.791mm,53.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,54.114mm)(57.791mm,54.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (57.391mm,54.914mm)(57.791mm,55.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,46.914mm)(58.591mm,46.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,47.714mm)(58.591mm,47.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,48.514mm)(58.591mm,48.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,49.314mm)(58.591mm,49.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,50.114mm)(58.591mm,50.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,50.914mm)(58.591mm,51.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,51.714mm)(58.591mm,52.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,52.514mm)(58.591mm,52.914mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,53.314mm)(58.591mm,53.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,54.114mm)(58.591mm,54.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.191mm,54.914mm)(58.591mm,55.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,44.514mm)(58.991mm,44.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,44.514mm)(59.391mm,44.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,48.514mm)(59.391mm,48.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,49.314mm)(59.391mm,49.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,50.114mm)(59.391mm,50.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,50.914mm)(59.391mm,51.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,51.714mm)(59.391mm,52.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,54.114mm)(59.391mm,54.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (58.991mm,54.914mm)(59.391mm,55.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.391mm,44.114mm)(59.391mm,44.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.791mm,46.114mm)(59.791mm,46.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.791mm,46.114mm)(60.191mm,45.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.791mm,50.114mm)(60.191mm,50.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.791mm,50.914mm)(60.191mm,51.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.791mm,51.714mm)(60.191mm,52.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.791mm,52.514mm)(59.838mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.791mm,54.114mm)(60.191mm,54.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.791mm,54.914mm)(60.191mm,55.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (59.838mm,52.514mm)(60.05mm,52.726mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.05mm,52.726mm)(60.133mm,52.726mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.133mm,52.726mm)(60.181mm,52.774mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.191mm,45.714mm)(60.191mm,45.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,43.714mm)(60.991mm,43.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,47.714mm)(60.943mm,47.362mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,50.114mm)(60.991mm,50.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,50.914mm)(60.991mm,51.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,51.714mm)(60.991mm,52.114mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,52.514mm)(60.628mm,52.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,53.314mm)(60.991mm,53.714mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,54.114mm)(60.991mm,54.514mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.591mm,54.914mm)(60.991mm,55.314mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.628mm,52.514mm)(60.84mm,52.726mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.84mm,52.726mm)(60.943mm,52.726mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.943mm,47.262mm)(60.943mm,47.362mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.943mm,47.262mm)(60.991mm,47.214mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.943mm,52.726mm)(60.991mm,52.774mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (60.991mm,53.714mm)(60.991mm,53.812mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,45.696mm)(72.898mm,45.697mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,45.697mm)(73.298mm,46.097mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,46.442mm)(72.898mm,46.47mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,46.47mm)(73.298mm,46.87mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,48.099mm)(73.298mm,48.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,48.899mm)(73.298mm,49.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,49.699mm)(73.298mm,50.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,50.499mm)(73.298mm,50.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,51.299mm)(73.298mm,51.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,55.299mm)(73.298mm,54.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,56.099mm)(73.298mm,55.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,56.899mm)(73.298mm,56.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,57.699mm)(73.298mm,57.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.898mm,58.499mm)(73.298mm,58.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.949mm,47.442mm)(72.966mm,47.442mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (72.966mm,47.442mm)(73.223mm,47.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.223mm,47.699mm)(73.298mm,47.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.298mm,46.097mm)(73.298mm,46.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.298mm,46.87mm)(73.298mm,46.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,45.696mm)(73.698mm,45.697mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,45.697mm)(74.098mm,46.097mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,48.099mm)(74.098mm,48.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,48.899mm)(74.098mm,49.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,50.499mm)(74.098mm,50.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,54.499mm)(74.098mm,54.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,55.299mm)(74.098mm,54.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,56.099mm)(74.098mm,55.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,56.899mm)(74.098mm,56.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,57.699mm)(74.098mm,57.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (73.698mm,58.499mm)(74.098mm,58.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (74.098mm,46.097mm)(74.098mm,46.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (74.498mm,50.499mm)(74.898mm,50.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (74.498mm,54.499mm)(74.898mm,54.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (74.498mm,55.299mm)(74.898mm,54.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (74.498mm,56.099mm)(74.898mm,55.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (74.498mm,56.899mm)(74.898mm,56.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (74.498mm,57.699mm)(74.898mm,57.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (74.498mm,58.499mm)(74.898mm,58.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,46.899mm)(78.498mm,46.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,52.499mm)(78.498mm,52.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,53.299mm)(78.498mm,53.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,54.099mm)(78.498mm,54.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,54.899mm)(78.498mm,55.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,55.699mm)(78.498mm,56.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,56.499mm)(78.498mm,56.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,57.299mm)(78.498mm,57.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.098mm,58.099mm)(78.498mm,58.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,46.899mm)(79.298mm,46.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,48.499mm)(79.298mm,48.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,49.299mm)(79.298mm,48.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,51.699mm)(79.298mm,51.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,52.499mm)(79.298mm,52.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,53.299mm)(79.298mm,53.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,54.099mm)(79.298mm,54.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,54.899mm)(79.298mm,55.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,55.699mm)(79.298mm,56.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,56.499mm)(79.298mm,56.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,57.299mm)(79.298mm,57.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (78.898mm,58.099mm)(79.298mm,58.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,46.099mm)(80.098mm,45.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,46.899mm)(80.098mm,46.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,47.699mm)(80.098mm,47.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,48.499mm)(80.098mm,48.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,49.299mm)(80.098mm,48.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,52.499mm)(80.098mm,52.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,53.299mm)(80.098mm,53.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,54.099mm)(80.098mm,54.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,54.899mm)(80.098mm,55.299mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,55.699mm)(80.098mm,56.099mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,56.499mm)(80.098mm,56.899mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,57.299mm)(80.098mm,57.699mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+   Violation between Width Constraint: Track (79.698mm,58.099mm)(80.098mm,58.499mm) on L1-TOP(Sign) Actual Width = 0.15mm, Target Width = 0.254mm
+Rule Violations :285
+
+Processing Rule : Width Constraint (Min=0.1mm) (Max=0.15mm) (Preferred=0.15mm) (InNetClass('DDR_BYTE0') Or InNetClass('DDR_BYTE1') Or InNetClass('DDR_DQ'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.1mm) (Max=0.15mm) (Preferred=0.15mm) (InComponent('U1') Or InComponent('U2'))
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.1mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=0.1mm) (InDifferentialPairClass('All Differential Pairs'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1mm) (InNetClass('DDR_BYTE1'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1mm) (InNetClass('DDR_BYTE0'))
+Rule Violations :0
+
+Processing Rule : Room XC7Z010-1CLG225I (Bounding Region = (100.584mm, 21.717mm, 261.239mm, 42.545mm) (InComponentClass('XC7Z010-1CLG225I'))
+Rule Violations :0
+
+Processing Rule : Room MT41K256M16TW-093_P (Bounding Region = (100.584mm, 1.397mm, 275.59mm, 20.447mm) (InComponentClass('MT41K256M16TW-093_P'))
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 500
+Waived Violations : 0
+Time Elapsed        : 00:00:01
